@@ -1,14 +1,18 @@
 /* Beyond the Portal — Minimalist Essay & Literary Reader
-   Inspired by darioamodei.com: warm paper, generous whitespace, zero clutter. */
+   Calibrated to the Sanctuary palette: warm ivory paper, slate ink, zero clutter. */
 
 :root {
-  --bg: #faf9f5;
-  --surface: #f2f0e8;
-  --ink: #181817;
-  --muted: #6b6860;
-  --border: #e5e2d8;
-  --accent: #181817;
-  --link-underline: #c4bfb2;
+  --bg: #FAFAF7;              /* Ivory Light */
+  --surface: #F0F0EB;         /* Ivory Medium */
+  --ink: #191919;             /* Slate Dark */
+  --muted: #666663;           /* Cloud Dark */
+  --border: #E5E4DF;          /* Ivory Dark */
+  --accent: #CC785C;          /* Book Cloth */
+  --accent-warm: #D4A27F;     /* Kraft */
+  --accent-sand: #EBDBBC;     /* Manilla */
+  --link-underline: #BFBFBA;  /* Cloud Light */
+  --focus: #61AAF2;           /* Focus */
+  --error: #BF4D43;           /* Error */
   --font-serif-en: "Newsreader", "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
   --font-serif-zh: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -346,6 +350,7 @@ html[lang="zh-CN"] .book-epigraph {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   line-height: 1.6;
+  white-space: pre-wrap;
 }
 
 .prose pre code {

@@ -151,8 +151,7 @@ Last night’s threads—tomato soup, biographies, compensation transactions—h
 ```text
 Portal KYC Verification Required
 
-To keep our community safe and compliant with regional access policies,
-please verify your identity before continuing.
+To keep our community safe and compliant with regional access policies, please verify your identity before continuing.
 
 Please prepare:
 1. A valid government-issued passport from a Supported Region.
@@ -258,12 +257,15 @@ In the background of the custom Tor Browser, the webmail tab twitched, a quiet `
 There were no red warning icons on the page, not a trace of reproach—just an impeccably phrased notice, word-for-word identical to the email that had just landed in his inbox.
 
 ```text
-Account Suspended
+Hello,
 
-Your account has been permanently disabled due to a violation of our
-Regional Access and Usage Policy.
+An internal investigation of suspicious signals associated with your account indicates a violation of our Usage Policy. As a result, we have revoked your access to Claude.
 
-If you believe this was a mistake, you may submit a one-time appeal below.
+To appeal our decision, log in to claude.ai with this account and you'll be taken to the appeals page. You can learn more about the process here.
+
+Regards
+
+A\'s Safeguards Team
 ```
 
 Zhou Kuo’s hands began to shake. He nearly threw himself back into the chair and clicked the tiny `Submit an appeal` link at the bottom.
@@ -277,15 +279,15 @@ Staring at the webmail inbox, he knotted his fingers tightly together.
 Eighty-three seconds later, the second email arrived.
 
 ```text
-Subject: Update on your account appeal
-
 Hello,
 
-After careful review, we have determined that your account cannot be reinstated.
-This decision is final.
+Thank you for taking the time to submit your appeal. After careful review, we decided not to restore access to Claude because of a violation of our Usage Policy.
 
-Thank you for your understanding.
-A\ Trust & Safety
+This decision is final, so you can't request another review. Support can't review appeals or share more about this decision.
+
+Regards
+
+A\'s Safeguards Team
 ```
 
 Zhou Kuo read those two sentences three times. Eighty-three seconds. *After careful review.* *This decision is final.* And still so polite at the end, thanking him for his understanding.

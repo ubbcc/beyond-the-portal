@@ -32,6 +32,18 @@
             "title": "The Final Decision",
             "slug": "01-final-decision",
             "source": "manuscript/en/01-final-decision.md"
+          },
+          {
+            "label": "Chapter 2",
+            "title": "Flesh and Depreciation",
+            "slug": "02-flesh-and-depreciation",
+            "source": "manuscript/en/02-flesh-and-depreciation.md"
+          },
+          {
+            "label": "Chapter 3",
+            "title": "Behind the Sanctuary",
+            "slug": "03-behind-the-sanctuary",
+            "source": "manuscript/en/03-behind-the-sanctuary.md"
           }
         ]
       }
@@ -67,6 +79,18 @@
             "title": "最终决定",
             "slug": "01-final-decision",
             "source": "manuscript/zh/01-final-decision.md"
+          },
+          {
+            "label": "第二章",
+            "title": "肉身折旧",
+            "slug": "02-flesh-and-depreciation",
+            "source": "manuscript/zh/02-flesh-and-depreciation.md"
+          },
+          {
+            "label": "第三章",
+            "title": "圣殿的背面",
+            "slug": "03-behind-the-sanctuary",
+            "source": "manuscript/zh/03-behind-the-sanctuary.md"
           }
         ]
       }

@@ -30,6 +30,8 @@
 Error: upstream connection reset by peer (relay-sg-04)
 ```
 
+（错误：上游对等端重置了连接（relay-sg-04））
+
 他皱起眉，切了备用节点。进度条转了两圈，依然没通。
 
 周阔靠回椅背，打算趁着中转站换线路的空当，自己先把下游对账那两百行逻辑顺一遍。这本来就是他的老本行。三年前刚进公司时，他能啃着冷包子一口气手写完整个撮合状态机，脑子里清清楚楚挂着七八层调用栈。
@@ -151,8 +153,7 @@ U 盘里装着一个从黑羽中转早期隐藏维基里拖下来的定制版 To
 ```text
 Portal KYC Verification Required
 
-To keep our community safe and compliant with regional access policies,
-please verify your identity before continuing.
+To keep our community safe and compliant with regional access policies, please verify your identity before continuing.
 
 Please prepare:
 1. A valid government-issued passport from a Supported Region.
@@ -160,6 +161,8 @@ Please prepare:
 
 [ Verify Identity ]
 ```
+
+（需要门扉验身验证：为维护社区安全并符合地区访问政策，请先验证您的身份再继续。请准备：1. 来自支持地区的有效政府签发护照；2. 可正常使用的摄像头，用于简短的实时生物特征核验。[ 验证身份 ]）
 
 周阔手里的水杯停在半空，水洒出几滴，落在桌沿上。
 
@@ -258,13 +261,18 @@ Please prepare:
 页面上既没有红色警告标志，也看不出一丁点指责的语气，只摆着一封措辞无可挑剔的通知，跟网页收件箱里刚落下来的那封邮件一字不差。
 
 ```text
-Account Suspended
+Hello,
 
-Your account has been permanently disabled due to a violation of our
-Regional Access and Usage Policy.
+An internal investigation of suspicious signals associated with your account indicates a violation of our Usage Policy. As a result, we have revoked your access to Claude.
 
-If you believe this was a mistake, you may submit a one-time appeal below.
+To appeal our decision, log in to claude.ai with this account and you'll be taken to the appeals page. You can learn more about the process here.
+
+Regards
+
+A\'s Safeguards Team
 ```
+
+（您好：针对您账号相关可疑信号的内部调查显示，您违反了我们的《使用政策》。因此，我们已撤销您对 Claude 的访问权限。如需对我们的决定提出申诉，请使用此账号登录 claude.ai，系统将引导您进入申诉页面。您可以在此处了解更多申诉流程。谨上，A\ 安全保障团队）
 
 周阔的手开始抖。他几乎是扑回椅子上，点开了最下面那行极小的 `Submit an appeal` 链接。
 
@@ -277,16 +285,18 @@ If you believe this was a mistake, you may submit a one-time appeal below.
 八十三秒后，第二封邮件落了下来。
 
 ```text
-Subject: Update on your account appeal
-
 Hello,
 
-After careful review, we have determined that your account cannot be reinstated.
-This decision is final.
+Thank you for taking the time to submit your appeal. After careful review, we decided not to restore access to Claude because of a violation of our Usage Policy.
 
-Thank you for your understanding.
-A\ Trust & Safety
+This decision is final, so you can't request another review. Support can't review appeals or share more about this decision.
+
+Regards
+
+A\'s Safeguards Team
 ```
+
+（您好：感谢您抽空提交申诉。经审慎复核，由于违反我们的《使用政策》，我们决定不恢复您对 Claude 的访问权限。这是最终决定，您无法再次申请复核。客服无法审理申诉或分享更多关于此决定的信息。谨上，A\ 安全保障团队）
 
 周阔盯着那两行字看了三遍。八十三秒，经审慎复核，此为最终决定，最后还不忘礼貌地感谢他的理解。
 

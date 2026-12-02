@@ -346,7 +346,7 @@ def render_blocks_latex(blocks: list[dict], skip_first_h1: bool = True) -> str:
         elif btype == "code":
             code_lines = [escape_latex(ln) for ln in b["text"].split("\n")]
             body = "\\\\{}\n".join(code_lines)
-            parts.append("\\begin{systembox}\n" + body + "\n\\end{systembox}")
+            parts.append("\\begin{systembox}%\n" + body + "\n\\end{systembox}")
         elif btype == "hr":
             parts.append(
                 "\n\\begin{center}\\color{RuleGray}\\rule{0.28\\textwidth}{0.4pt}\\end{center}\n"
@@ -515,9 +515,8 @@ def build_web(book: dict) -> None:
 
 <div class="editions-bar">
   <span class="editions-label">{editions_label}</span>
-  <a href="{pdf_zh_href if is_zh else pdf_en_href}">{"下载 LaTeX PDF（中文版）" if is_zh else "Download LaTeX PDF (English)"}</a>
+  <a href="{pdf_zh_href if is_zh else pdf_en_href}">{"下载中文版 PDF" if is_zh else "Download LaTeX PDF (English)"}</a>
   <a href="{pdf_en_href if is_zh else pdf_zh_href}">{"Download English PDF" if is_zh else "下载中文版 PDF"}</a>
-  <a href="{world_href}">{html.escape(cfg["worldbuilding"]["title"])}</a>
 </div>
 
 <section class="toc-section">
