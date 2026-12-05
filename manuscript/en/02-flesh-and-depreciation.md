@@ -1,10 +1,10 @@
 # Chapter 2: Flesh and Depreciation
 
-At 9:05 a.m. on Thursday, the projector hummed inside the fourteenth-floor conference room, throwing a harsh red line across the white wall.
+Inside the eleventh-floor conference room, the projector hummed steadily, throwing a harsh red line across the white wall.
 
-The clearing-and-settlement repository had stalled at last night’s eleven o’clock commit. Zhou Kuo sat in the chair closest to the door, his laptop lid closed in front of him.
+Just past Thursday’s nine a.m. freeze, the clearing-and-settlement repository still sat stalled at last night’s eleven o’clock commit. Zhou Kuo sat in the chair closest to the door, his laptop lid closed in front of him.
 
-Team lead Old Ma stared at the projection for half a minute before turning his head, his tone even flatter than the previous evening. “The exception-compensation branch didn’t get merged?”
+Team lead Old Ma stared at the projection for a long moment before turning his head, his tone even flatter than the previous evening. “The exception-compensation branch didn’t get merged?”
 
 “Didn’t finish it,” Zhou Kuo said.
 
@@ -76,21 +76,21 @@ Zhou Kuo peeled off his faded fleece, jammed it into the bottom of his pack, and
 
 Following the contact phrase, he met the snakehead Ah Kun in a mildewed backstreet guesthouse behind the docks. Ah Kun was in his thirties, wiry, chewing betel nut that stained the gaps between his teeth red. Wearing rubber finger cots, he ran every bill unwrapped from Zhou Kuo’s waist through a counter, pulling out two frayed notes and making Zhou Kuo swap them for crisper ones.
 
-“How was border control so loose?” Zhou Kuo wiped sweat from his neck, unable to hold the question back. “I’m on the Supported Regions’ joint blacklist. Passport number, face, all of it.”
+“How was border control so loose?” Zhou Kuo wiped sweat from his neck, unable to hold the question back. “I’m blacklisted over in the Supported Regions. Passport number, face, all of it.”
 
-Ah Kun tossed the bound bills into a tin strongbox, snorted, and spat a stream of red juice onto the floor. “Brother, did sitting in an office fry your head? The Grey Zones and these broke equatorial states under our feet got kicked out of the Supported Regions’ aviation and financial clearing networks two years ago. Half the booths here still run ten-year-old offline terminals on flaky broadband. Who’s bored enough to sync Portal blacklists for the lords across the ocean?”
+Ah Kun tossed the bound bills into a tin strongbox, snorted, and spat a stream of red juice onto the floor. “Brother, did sitting in an office fry your head? Direct flights and cross-border bank lines between the Grey Zones and these broke equatorial holes got cut off across the ocean two years ago. The customs booths here still run ten-year-old standalone boxes on broadband that drops every other day. Who’s bored enough to go online checking blacklists for the big shots across the sea?”
 
-He slapped the lid of the box and cut his eyes sideways at Zhou Kuo. “If the clearing nets hadn’t snapped clean off, our whole trade would’ve been gutted long ago. Quit asking questions. Pier Three, eleven tonight. No big bags, and scrub every tracking app off your phone.”
+He slapped the lid of the box and cut his eyes sideways at Zhou Kuo. “If the two sides were still wired together, our whole smuggling trade would’ve been smashed long ago. Quit asking questions. Pier Three, eleven tonight. No big bags, and strip every location app off your phone.”
 
 At eleven that night, Zhou Kuo filed behind seven strangers into the lower hold of a bulk carrier whose waterline had rusted dark brown.
 
 There were no lights below deck, only dim yellow slivers leaking through seams in the hatchway. The air reeked of sharp diesel fumes, mildewed burlap, and sour sweat. The moment the ship cleared port, the engines roared right beneath the steel plates, vibrating hard enough to tighten his chest. For three straight days, eight people packed into a sheet-metal crawlspace barely ten square meters wide. When thirsty, they drank tepid jug water; when hungry, they gnawed cold compressed rations; everything else went into an uncovered blue plastic bucket in the corner. Whenever the swell rose, urine sloshed over the rim and crept across the tilted deck plates toward their feet.
 
-Curled in a corner with his legs gone numb, Zhou Kuo looked down at his grey-and-white mesh running shoes. The uppers were already blotched with dark yellow grease and bilge stains.
+Curled in a corner with his legs gone numb, Zhou Kuo looked down at his grey-and-white mesh running shoes. The uppers were already blotched with dark yellow grease and bilge stains. Pressed against his left shoulder sat a woman in her mid-thirties wearing a pilled beige knit cardigan, clutching a peeling old briefcase tight against her ribs. On the second night, when heavy swells rolled the hull, Zhou Kuo passed her half a bottle of warm water; in the dim sliver of light leaking through the deck seam, he noticed the hand taking the bottle—long, pale fingers without a trace of rough callus across the thumb web, only a faint smooth dent inside the first knuckle of her right middle finger from years of gripping a pen. Thanking him in a whisper, she gave a crooked smile and murmured that she had spent nine years translating pharmaceutical patents at an international firm back home before cross-ocean translation interfaces crushed local rates by ninety percent, shuttering the office overnight while her parents still waited on prescription money. Then she turned her head against the bulkhead, shut her eyes, and didn’t speak another word.
 
 Before dawn on the fourth day, the freighter nosed into a deserted mangrove mudflat. The moment they stepped onto the unstable silt, handlers shoved them straight into the back of a semi hauling a rusted shipping container.
 
-The morning equatorial sun baked the container walls burning hot. Sealed airtight save for four fist-sized vent holes punched through the steel roof, the box lurched violently over rutted dirt tracks. The air thinned by the hour. Beside him, a middle-aged woman began quietly retching, filling the pitch-dark chamber with sour vomit stench. Zhou Kuo pressed his forehead against his knees, gulping shallow breaths as sweat dripped steadily off the tip of his nose onto his trousers.
+The morning equatorial sun baked the container walls burning hot. Sealed airtight save for four fist-sized vent holes punched through the steel roof, the box lurched violently over rutted dirt tracks. The air thinned by the hour. Beside him, the former translator who had shared his water the night before clapped a hand over her mouth and began quietly retching, filling the pitch-dark chamber with sour vomit stench. Zhou Kuo pressed his forehead against his knees, gulping shallow breaths as sweat dripped steadily off the tip of his nose onto his trousers.
 
 The truck halted at midnight. The steel doors swung back, and a guide hissed for everyone to jump down—no flashlights, no talking.
 
@@ -106,7 +106,7 @@ Everyone froze. A stark white searchlight column sliced through the canopy and s
 
 “Down! Get in the fucking mud!” The lead snakehead hissed furiously, doubled back, grabbed Zhou Kuo by the scruff of his collar, and slammed him face-first into the muck beside the trail.
 
-Freezing, rank mud flooded his ears and nostrils. Zhou Kuo choked down a mouthful and clapped a hand over his mouth to muffle a cough. Half the snakehead’s weight pinned his back, hot, ragged breath hammering against his ear in a vicious whisper. “Don’t look up! Bury your face in the mud! That iron bird up there hunts body heat—same damn thing as the Metering Bureau satellites over the city. Show one patch of warm meat and it paints a red box right on you!”
+Freezing, rank mud flooded his ears and nostrils. Zhou Kuo choked down a mouthful and clapped a hand over his mouth to muffle a cough. Half the snakehead’s weight pinned his back, hot, ragged breath hammering against his ear in a vicious whisper. “Don’t look up! Bury your face in the mud! That iron bird up there hunts live body heat—show one patch of warm meat and it paints a red dot right on its screen!”
 
 The edge of the searchlight washed over the leaves fifteen meters overhead. The faint chop of rotors vibrated against his eardrums. Zhou Kuo pressed his cheek flat into the cold slurry, holding utterly still, clamping his jaw shut to keep his teeth from chattering aloud.
 
@@ -148,7 +148,7 @@ As the truck climbed onto the outer ring viaduct, Zhou Kuo braced against the ra
 
 Night had fallen completely. Across the expressway, the commercial district blazed bright as noon, ten-story holographic lightboxes hovering in the dark air. The display bathed the skyline in that familiar warm-sand glow. A well-dressed couple wearing sleek neural headbands strolled smiling along a virtual shore, understated English copy scrolling beneath them to advertise the new season of immersive companionship and open-world games from A\\’s entertainment division.
 
-“Quit staring. Wishing won’t get you any,” a lean, weathered man sitting beside him muttered after glancing through the crack. His surname was Liu; he had crossed six months ahead of Zhou Kuo and was rotating in from another site. “The local white-collars in the city who lost their jobs to the Saint live on government stipends and stay cooped up inside those rigs all day—eat, plug in, dream, keeps ’em off the streets. Undocumented laborers like us don’t even qualify to play the games.”
+“Quit staring. Wishing won’t get you any,” a lean, weathered man sitting beside him muttered after glancing through the crack. His surname was Liu; he had crossed six months ahead of Zhou Kuo and was rotating in from another site. “City office folks who lost their jobs to machines collect government handouts and stay cooped up wearing those hoops all day having sweet dreams. Undocumented hands like us don’t even have the papers to buy one.”
 
 Zhou Kuo said nothing and pulled his eyes away.
 
@@ -166,15 +166,15 @@ The truck finally rolled to a halt inside a sprawl of tin shanties less than two
 
 Rows of flimsy corrugated-steel bunkhouses huddled across frozen wasteland scarred with iron-hard tire ruts. Zhou Kuo drew a thin, sweat-stinking quilt and pulled his fleece tight. Looking down at the grey-and-white summit shoes—now shredded completely into ragged flaps—he stood still for a few seconds, bent down, slipped them off, and dropped them into a rusted oil-drum trash bin outside the shed.
 
-Dinner was lukewarm stewed potatoes and green beans. When it came time to collect work badges, Zhou Kuo stood in line outside a prefab shack lit by a bare bulb at the end of the compound. The door stood slightly ajar. Inside, the broker boss from the safe house hunched his shoulders over a phone on speaker, his tone vastly more deferential than the night before.
+Dinner was lukewarm stewed potatoes and green beans. When it came time to collect work badges, Zhou Kuo stood in line outside a prefab shack lit by a bare bulb at the end of the compound. The door stood slightly ajar. Inside, Down Vest from the safe house the night before stood with a cigarette between his teeth talking on speakerphone, several municipal scrap transfer slips spread across his desk.
 
-A raspy, tightly controlled northern male voice came through the static. “...quick hands. Pick two who’ve worked electrical-mechanical or know their way around code and conduits, stick ’em in the Seven perimeter descaling crew. Two veterans from last month broke down; we’re short hands.”
+A raspy, tightly controlled northern male voice came through the static. “...about that favor I asked you to watch for—steady newcomers with quick hands who’ve done electrical work or know their way around server-room conduits. Send two over to the Seven perimeter descaling crew if you’ve got a match. Cash finder’s fee on the side, same as always.”
 
-“Got it, got it. Fresh batch just rolled in—got a former coder right here, I’ll assign him straight over,” the broker boss said, bowing even over the phone.
+“Relax, Brother Chen. Fresh batch rolled in last night—got an ex-office programmer right here. I’ll stick him on Old Ge’s truck in the morning,” Down Vest said with a laugh, flicking ash onto the floor. “You can work him all you want, long as his pay still clears through my ledger first to dock the interest.”
 
-A brief pause crackled on the line before the voice added casually, “Ledger goes by the old rules. Cash only. Don’t touch any online clearing rails, and don’t leave logs lying around the shanties.”
+A brief pause crackled on the line before the voice answered flatly, “I stay out of your camp’s debts. Just make sure he keeps his head down—no online transfers, and don’t leave rosters lying around the shanties.”
 
-The call clicked off. Zhou Kuo stepped inside and gave his name. The broker boss sized him up, flipped open a dog-eared ledger, checked off Zhou Kuo’s name, and reached for a crudely carved black wooden stamp.
+The call clicked off. Zhou Kuo stepped inside and gave his name. Down Vest sized him up, flipped open a dog-eared ledger, checked off Zhou Kuo’s name, and reached beside the municipal transfer slips for a crudely carved black wooden chop used to countersign subcontractor receipts, stamping it casually onto the dispatch stub.
 
 Overloaded with ink, it left a smudged black blot whose edges faintly trailed two slender strokes like folded wings. Having gone five straight days without a full night’s sleep, Zhou Kuo felt lead weights hanging off his eyelids; he barely glanced at it, took a laminated paper temp badge without a photo, and went back to his bunk to collapse.
 
@@ -194,7 +194,7 @@ Passing the guard booth, Zhou Kuo’s shoulders tensed involuntarily. He watched
 
 Old Ge didn’t even make them get out. Leaning from the cab window, he slapped a stack of laminated subcontractor badges onto the sill and tapped a scuffed white municipal janitorial swipe card against the reader. *Beep.* The barrier arm swung up. The guard kept rubbing his hands together for warmth, never once raising his eyes toward the truck bed.
 
-The pickup pulled onto the pad and killed its engine. Old Ge hopped down, eyed the pale-faced newcomers, hawked a thick glob of phlegm onto the concrete, and barked a scornful laugh. “Quit hunching like kicked dogs! Only the core compute halls and server floors inside scan irises and check chip lineage. This outer ring of municipal secondary-loop heat-exchange buffer stations and grit culverts was spun off from Sanctuary logistics years ago—subcontracted layer after layer down to municipal sanitation outfits. Long as you idiots aren’t crazy enough to climb the live fence inside, nobody gives a shit whether you’re on a blacklist or a whitelist!”
+The pickup pulled onto the pad and killed its engine. Old Ge hopped down, eyed the pale-faced newcomers, hawked a thick glob of phlegm onto the concrete, and barked a scornful laugh. “Quit hunching like kicked dogs! Only the main halls inside scan eyeballs and check papers. This outer ring of water-exchange pits and stinking sewer ditches outside the big wall got spun off years ago—subcontracted layer after layer down to municipal mucking crews like us. Long as you idiots aren’t crazy enough to climb the live wire inside, nobody gives a shit whether you’ve got papers or not!”
 
 Two veteran workers leveraged open a heavy manhole cover. A scalding white column of wet steam surged out of the black shaft, blooming into a dense fog bank against the sub-zero wind.
 
@@ -210,13 +210,13 @@ Below a low concrete curb along the right side sank a two-meter-deep grit-settli
 
 Under the headlamp beam, the rough concrete sides of the channel wore a stony, greyish-yellow crust of calcified mineral scale two to three centimeters thick, packed beneath with sticky black-grey dust sludge.
 
-A skinny kid in his early twenties who had arrived in Zhou Kuo’s batch tugged his mask down to spit out sour bile, clutching his chest for air, and muttered under his breath, “Giant temple like this, machines inside smart as gods—why don’t they drop a few robots down here to do this...”
+A skinny kid in his early twenties who had arrived in Zhou Kuo’s batch tugged his mask down to spit out sour bile, clutching his chest for air, and muttered under his breath, “Giant temple like this, machines inside smart as gods—why don’t they drop a few iron men down here to do this...”
 
 Old Ge happened to be walking up behind him. Hearing that, he swung a steel-toed work boot straight into the side of the kid’s rubber boot, nearly kicking him headlong into the channel.
 
-“Did seawater rot your brains out?” Old Ge planted his hands on his hips, bellowing over the thrum of distant pumps. “The lords upstairs actually dropped two embodied robot dogs into this pit two years back! One of those things costs more than twenty of our lives put together! And what happened? Forty-plus degrees down here, hundred percent humidity—ten minutes in, the optical sensors fogged solid blind! This fucking alkaline scale grit chewed straight into the hydraulic joints and seized two servo motors in three days!”
+“Did seawater rot your brains out?” Old Ge planted his hands on his hips, bellowing over the thrum of distant pumps. “The lords upstairs actually dropped two four-legged iron dogs into this pit two years back! One of those things costs more than twenty of our lives put together! And what happened? Forty-plus degrees down here, scalding white steam in your face—ten minutes in, the glass eyeballs on their foreheads fogged solid blind! This fucking alkaline mud grit worked straight into the leg seams and burned out two motors in three days!”
 
-Old Ge yanked the flat-iron scraper out of Zhou Kuo’s hand and banged it clanging against the concrete wall in front of all of them. “The depreciation bill to tear down and reseal those waterproof gaskets once pays me enough to hire five undocumented line-walkers who don’t dare call the cops to crawl down here scraping scale for a whole year! Machines are delicate—too expensive to fix! Human flesh is tough, cheap, and when one breaks you swap in another. Got that? Window’s two hours sharp. Drag your feet and I dock the lot of you. Now get your asses in the ditch!”
+Old Ge yanked the flat-iron scraper out of Zhou Kuo’s hand and banged it clanging against the concrete wall in front of all of them. “The shop labor just to crack that metal shell open and swap a waterproof rubber ring once pays me enough to hire five undocumented line-walkers who don’t dare call the cops to crawl down here scraping scale for a whole year! Fancy iron is delicate—too pricey to pamper! Human flesh is tough, dirt cheap, and when one wears out you swap in another. Got that? Drain window’s two hours sharp. Drag your feet and I dock the lot of you. Now get your asses in the ditch!”
 
 The tirade echoed dull and heavy down the steaming arched culvert.
 
@@ -236,7 +236,7 @@ Within fifteen minutes, sweat and culvert condensation soaked completely through
 
 His palms had long since gone soft. Hands that had tapped mechanical keyboards for a decade quickly burned raw along the pads and thumb webs; even inside rubber gloves, he could feel hot blisters rising.
 
-He drove the blade downward, stroke after stroke, grey-yellow scale shavings pattering steadily into the mud below. Through a dozen meters of reinforced concrete directly above his head, tens of thousands of compute chips inside Sanctuary Seven were running at full tilt. Up there, Saint Claude needed eleven seconds flat to audit a hundred-page Wall Street bond indenture, or to finish a distributed deadlock fix for the man he had been three weeks ago on a fourteenth-floor office carpet.
+He drove the blade downward, stroke after stroke, grey-yellow scale shavings pattering steadily into the mud below. Through a dozen meters of reinforced concrete directly above his head, tens of thousands of compute chips inside Sanctuary Seven were running at full tilt. Up there, Saint Claude needed eleven seconds flat to audit a hundred-page Wall Street bond indenture, or to finish a distributed deadlock fix for the man he had been a month ago on an eleventh-floor office carpet.
 
 And down here, that backend engineer stripped of his second brain knelt in a forty-degree effluent culvert beneath her feet, wielding a five-dollar strip of flat iron to scrape kidney stones out of her cooling loop one inch at a time.
 

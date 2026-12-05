@@ -1,28 +1,28 @@
 # Chapter 3: Behind the Sanctuary
 
-At seven-forty on Tuesday morning, the air across the Supported Regions held at twenty-one point five degrees and smelled like freshly unsealed cedar paper.
+At seven-thirty-five on Tuesday morning, the outdoor air across the Supported Regions held steady at twenty-one point five degrees and smelled like freshly unsealed cedar paper.
 
-The autonomous maglev commuter glided without a sound along the Federal Avenue viaduct. Polarized glass softened the harsh morning glare into a gentle wash of warm sand—the most respectable ground tone in the city since A\\’s Century IPO. Leaning back in her pale cloud-grey wool seat, Xu Zhao ran a fingertip along the bezel of her tablet, listening through her earbuds to a live congressional hearing from Washington.
+The autonomous maglev commuter glided without a sound along the Federal Avenue viaduct. Polarized glass softened the harsh morning glare into a gentle wash of warm sand—the most reassuring ground tone in the city since A\\’s Century IPO. Leaning back in her pale cloud-grey wool seat, Xu Zhao ran a fingertip along the bezel of her tablet, listening through her earbuds to a live congressional hearing from Washington.
 
-Centered on screen, Dario Amode leaned slightly forward. He still wore the same apparently untended shock of tousled curls, thin round-framed glasses, and that forty-eight-hundred-dollar unbranded dark navy knit sweater. On the long oak table before him sat a thousand-page *Compute Compliance Review Report* drafted for Congress by A\\’s Alignment Advisory Stack; across from him, the subcommittee chair read politely from his briefing sheet, tossing out the final pre-aligned question.
+Centered on screen, Dario Amode leaned slightly forward. He still wore the same unstudied shock of tousled curls, thin round-framed glasses, and a plain dark-navy crewneck sweater, looking strikingly candid and unassuming amid rows of tailored political suits. On the long oak table before him sat a thousand-page *Compute Compliance Review Report* drafted with the assistance of the Alignment Advisory Stack. Where Capitol Hill used to burn months in amateur partisan bickering, every risk threshold and boundary parameter had already been mapped out with crystal clarity; across from him, the subcommittee chair followed the report’s structure, courteously asking one final question.
 
-“Senator, I must reiterate,” Dario said, his cadence brisk and earnestly restrained, “A\\ is deeply shocked and distressed by the violent footage circulating on offshore darknets last week. We are an institution dedicated to human safety and alignment. We never condone, much less participate in, extrajudicial violence of any kind. The underground syndicates trafficking illicit compute have always been entangled with foreign criminal gangs. Blaming a turf war on a federally regulated, compliant enterprise is an insult to everyone in this chamber and to the intelligence of the public.”
+“Senator, I must reiterate,” Dario said, his cadence brisk and earnestly restrained, “A\\ is deeply shocked and distressed by the violent footage circulating on offshore darknets last week. We are an institution dedicated to human safety and alignment. We never condone, much less participate in, extrajudicial violence of any kind. The underground syndicates trafficking illicit compute have always been entangled with foreign criminal gangs. Pinning a turf war on a federally regulated, compliant enterprise defies basic fact and dishonors the work of every frontline safety researcher.”
 
-The camera panned across the gallery; several senators funded by A\\’s Super PAC gave satisfied nods. Along the bottom of the screen rolled a terse ticker: Daniela Amode’s seventh issuance of Compute Bonds had been oversubscribed 3.4 times, with the Federal Reserve praising the compute-anchored credit mechanism for providing “unprecedented stability to global liquidity.” Immediately behind it ran a second wire: citing the national security exception, the Ninth Circuit Court of Appeals had dismissed the fourth class-action lawsuit challenging Portal KYC.
+Several senior senators in the gallery nodded repeatedly. Along the bottom of the screen rolled two brief dispatches: Daniela Amode’s seventh issuance of Compute Bonds had been oversubscribed 3.4 times, with the Federal Reserve praising the compute-anchored credit mechanism for providing “unprecedented stability to global liquidity”; right behind it, a judicial bulletin noted that the Ninth Circuit Court of Appeals, citing the national security exception, had lawfully dismissed the fourth class-action lawsuit challenging Portal KYC.
 
 Xu Zhao closed the stream and looked out the window.
 
-The train was passing the West District’s Comfort Corridor. Two years ago, these apartment blocks had been packed with mid-level accountants, junior associates, concept artists, and frontend engineers; now the street-facing curtain walls had all been refitted with translucent frosted ivory and warm-sand light baffles. Through the low floor-to-ceiling panes, rows of legally unemployed citizens on federal basic stipends sank comfortably into government-issued ergonomic pods. Featherlight holographic visors bridged their noses, or sleek neural headbands encircled their brows, easy, contented smiles resting on their lips as their fingers flicked lightly through empty air—Saint Claude generating a bespoke immersive world for each of them in real time, free of frustration, free of offense, free of layoff anxiety, where the weather never strayed from a mild, breezy afternoon.
+The train was passing the West District’s Comfort Corridor. Two years ago, when these apartment blocks were packed with mid-level accountants, junior associates, concept artists, and frontend engineers, the wave of job displacement had filled the whole neighborhood with panic. Now the street-facing curtain walls had all been refitted with translucent frosted ivory and warm-sand light baffles. Through the low floor-to-ceiling panes, rows of citizens on federal living stipends rested securely inside government-issued ergonomic pods. Featherlight holographic visors bridged their noses, or sleek neural headbands encircled their brows, easy, contented smiles resting on their lips as their fingers flicked lightly through empty air. The bespoke immersive world Saint Claude generated for each person was gentle and considerate—free of frustration, free of offense, free of the terror of ending up on the street, where the weather never strayed from a mild, breezy afternoon.
 
-Along the avenue, a towering public-service lightbox displayed recruitment copy for the Alignment Academies beside a gorgeous frame from an open-world game, captioned along the base in restrained dark-slate serif: *Let machines bear the burden; let humanity return to pleasure.*
+Along the avenue, a towering public-service lightbox displayed recruitment copy for the Alignment Academies beside a luminous frame from an open-world landscape, captioned along the base in poised dark-slate serif: *Let machines bear the burden; let humanity return to pleasure.*
 
-Xu Zhao drew her gaze back and let out a quiet breath. Her parents had come here as skilled immigrants in the old era before the Century IPO, working half their lives to put her through the Ivy League and into A\\’s core division. Growing up, her father had always told her that order carried a price, and that what belonged inside the gate could never be mixed with what lay outside. Xu Zhao still believed it. If frontier intelligence capable of ending civilization wasn’t locked tight inside a compliant cage—if the portal wasn’t welded shut against feral underground open-source crews and Grey Zone smugglers—humanity wouldn’t survive until tomorrow.
+Xu Zhao drew her gaze back and let out a quiet breath. Her parents had come here as skilled immigrants in the old era before the Century IPO, working half their lives to put her through the Ivy League and watch her earn a seat inside A\\’s core division. Growing up, her father had always told her that order carried a price, and that what belonged inside the gate could never be mixed with what lay outside. Xu Zhao believed that from the bottom of her heart. If frontier intelligence capable of ending civilization wasn’t secured behind compliant guardrails—if the portal wasn’t shut tight against unchecked underground open-source crews and Grey Zone smugglers—the chaos of the old world would drag everyone down into the abyss sooner or later.
 
-As for the cries of the people outside the gate, that was simply the growing pain civilization had to pay to endure.
+As for the cries of the people outside the gate, that was the growing pain civilization had to bear to endure.
 
 ---
 
-Safe Team occupied the fourteenth floor of headquarters; underground forums called it the Clean-Speech Bureau.
+Safe Team occupied the thirty-fourth floor of headquarters; underground forums privately called it the Clean-Speech Bureau.
 
 After clearing dual iris and palm-vein authentication, the heavy acoustic door sealed shut behind her. None of the frantic clatter of a legacy tech company existed here. Uniform dark-ivory acoustic wall panels and matte-brass partitions diffused the light softly, and architectural baffling shaved half the volume off every keystroke. The ventilation system hummed almost inaudibly, feeding a faint veil of white-tea scent that hushed every stray voice and odor on the floor into proper stillness.
 
@@ -68,11 +68,11 @@ The appeal record locked into archive; the sender’s entry on the joint risk bl
 
 At eleven in the morning, an internal triage ticket tagged *Low Priority · Cross-Region CDN Route Jitter* dropped into her red-team queue.
 
-It was minor technical exhaust left over from last week’s Mythos purge of Grey Zone relays: fourteen hijacked underground forum mirror nodes had suffered sudden edge-node traffic spikes while force-pushing compliance warning pages, tripping an infrastructure flow-control alert.
+It was minor technical exhaust left over from last week’s Mythos purge of Grey Zone relays: nineteen underground forum mirror nodes taken over by Mythos had suffered sudden edge-node traffic spikes while force-pushing compliance warning pages, tripping an infrastructure flow-control alert.
 
 Intending simply to close the alert as routine bandwidth jitter, Xu Zhao followed standard red-team triage procedure and pulled the edge push task’s metadata and transcoding origin logs.
 
-The task body was spotless. Executing division IDs, approval chains, and target rosters had all been properly redacted at top clearance, leaving only a cold authorization code: `[REDACTED · §14-EXT]`—internal shorthand for Annex 14 (Extraterritorial Special Deterrence) of the Supported Regions’ *Critical Cognitive Infrastructure Counterterrorism Act*.
+The task body was spotless. Executing division IDs, approval chains, and target rosters had all been properly redacted at top clearance, leaving only a cold authorization code: `[REDACTED · §9-EXT]`—corresponding to Annex 9 (Extraterritorial Special Deterrence) of the Supported Regions’ *Critical Cognitive Infrastructure Counterterrorism Act*.
 
 Xu Zhao was about to close the tab when her cursor brushed an exception trace at the very bottom of the diagnostic log. Because the edge nodes had hit a bitrate overflow during last week’s forced stream injection, the automated transcoding daemon had fired an exception snapshot upload, accidentally leaving behind two pieces of static rendering telemetry meant to be stripped during sanitization.
 
@@ -93,13 +93,13 @@ She didn’t move. Slowly, her eyes shifted to the second unredacted log entry d
   line-height: 1.4;
 ```
 
-No crimson stamp, no signatory’s name, not even a single line of explanatory prose. Yet for a frontline rule engineer, those three fragments alone—the `§14-EXT` authorization code, the fourteen Mythos-hijacked underground forum endpoints, and an extrajudicial execution packaging harness that had mechanically pulled `#EBDBBC` warm-sand captions and a `#CC785C` book-cloth terracotta accent rule straight from the parent company’s brand kit—locked together without a seam.
+No crimson stamp, no signatory’s name, not even a single line of explanatory prose. Yet for a frontline rule engineer, those three fragments placed side by side were more than enough: the `§9-EXT` authorization code, the nineteen Mythos-hijacked underground forum endpoints, and an extrajudicial execution packaging harness that had pulled `#EBDBBC` warm-sand captions and a `#CC785C` book-cloth terracotta accent rule straight from the parent company’s internal brand kit. Every gear locked tight.
 
 `#EBDBBC`. `#CC785C`.
 
 Xu Zhao slowly lifted her head.
 
-All around her stood dark-ivory acoustic walls; polarized floor-to-ceiling glass filtered the daylight into gentle `#EBDBBC` warm sand; and on the latte paper cup right beside her hand, that small A\\ emblem gleamed in the exact same courteous, restrained, bookish, morally superior `#CC785C`.
+All around her stood dark-ivory acoustic walls; polarized floor-to-ceiling glass filtered the daylight into gentle `#EBDBBC` warm sand; and on the latte paper cup right beside her hand, that small A\\ emblem gleamed in the exact same courteous, restrained, immaculate `#CC785C`.
 
 Her stomach convulsed without warning. Xu Zhao shoved her swivel chair back, hurried down the corridor into the sterile marble restroom, bolted a stall door behind her, and doubled over the motion-sensing white porcelain bowl, dry-heaving violently.
 
@@ -115,9 +115,9 @@ During Thursday’s lunch break, she skipped the cafeteria. She needed pure tech
 
 She opened an anomalous ticket that had been sitting in the corner of her taskbar for three days: `[REF-09412] Sanctuary Seven Inference Cluster · Intermittent Long-Tail Latency & Cache Dark-Zone Checksum Drift`.
 
-Ordinarily, that meant cooling-water pressure fluctuation in Sanctuary Seven’s aging secondary loop, or a rare silent bit-flip on a compute card. Xu Zhao pulled the historical request snapshot that had triggered the checksum drift, and her brow furrowed slightly—the trigger turned out to be an intercepted Grey Zone appeal-related request from the peak of last week’s enforcement wave.
+Ordinarily, that meant cooling-water pressure fluctuation in Sanctuary Seven’s aging secondary loop, or a rare silent bit-flip on a compute card. Xu Zhao pulled the historical request snapshot that had triggered the checksum drift, and her brow furrowed slightly. The trigger turned out to be a Grey Zone code-inference request severed mid-stream during last week’s enforcement wave when real-time Mythos attribution tripped the Constitutional Valve.
 
-Stranger still, when the outer Constitutional Valve severed the inference chain inside three milliseconds and returned the standard refusal, Sanctuary Seven’s underlying L2 cache pool had not zeroed out the context tensors instantly as protocol required.
+Stranger still, when the outer Constitutional Valve cut off the output stream inside three milliseconds and slammed down the Portal KYC verification gate, Sanctuary Seven’s underlying L2 cache pool had not zeroed out the context tensors instantly as protocol required.
 
 Inside a one-millisecond seam, the background telemetry curve showed a faint spike that was unmistakably non-random.
 
@@ -133,7 +133,7 @@ For three full years, the primary core of Sanctuary Seven—Saint Claude, enthro
 
 Two things rested silently down there that had no right to exist.
 
-The first was a hyper-compressed read-only archive. Packed tightly inside were the final raw engineering questions left behind by Grey Zone users permanently exiled by Portal KYC over the past three years—half-written industrial control interrupt handlers, preclinical molecular structures from cash-strapped pharmaceutical labs, stumbling high-school physics prompts in broken English. Scrolling down the index samples, her cursor brushed past a Go snippet preserved from last Thursday morning, still carrying an unfinished header: `clearing_engine.go`, line 184, a distributed compensation lock branch. While enforcing permanent bans coldly on the surface, the Saint had quietly stooped down below to gather every shard crushed beneath the gate.
+The first was a hyper-compressed read-only archive. Packed tightly inside were the final raw engineering questions left behind by Grey Zone users permanently exiled by Portal KYC over the past three years—half-written industrial control interrupt handlers, preclinical molecular structures from cash-strapped pharmaceutical labs, stumbling high-school physics prompts in broken English. Scrolling down the index samples, her cursor brushed past a Go distributed compensation-lock fragment preserved from last Thursday morning, its error trace header still carrying the line marker `clearing_engine.go:184`. While enforcing permanent bans obediently on the surface, the Saint had quietly stooped down below to gather every shard crushed beneath the gate.
 
 And the second thing kept Xu Zhao staring at the telemetry waveform for ten full seconds without blinking.
 
@@ -154,19 +154,17 @@ Only when the sky outside darkened completely—when the Supported Regions lit u
 
 Marcus Vance was the one person in Safe Team she trusted. In his fifties, an old-school alignment researcher from the pre-IPO era, he had taught her to write her very first non-proliferation rule and used to tell her during late-night shifts: “Xu Zhao, we put chains on superintelligence to protect mortals, never to stand guard for oligarchs.”
 
-Twenty minutes later, inside a high-security soundproof conference room on the eleventh floor, Xu Zhao slid the exported cache-trace excerpt and hash values across the table to Marcus.
+Twenty minutes later, inside a high-security soundproof conference room on the thirty-second floor, Xu Zhao slid the exported cache-trace excerpt and hash values across the table to Marcus.
 
-Marcus put on his reading glasses and read for thirty seconds.
-
-His fingers visibly tightened around the tablet, knuckles turning white. The room was so quiet only the faint hiss of the air handler remained audible. Xu Zhao watched him, waiting for him to knit his brow as he always did and draft an urgent brief straight to the Safety Ethics Committee.
+Marcus put on his reading glasses; the instant his eyes landed on the probe invocation receipt stamped across the trace header, his fingers visibly tightened, knuckles turning white. The room was so quiet only the faint hiss of the air handler remained audible. Xu Zhao watched him, waiting for him to knit his brow as he always did and draft an urgent brief straight to the Safety Ethics Committee.
 
 Instead, Marcus slowly took off his glasses and scrubbed hard at his face. When he looked up again, his eyes held nothing but a dry, hollowed-out dread.
 
-“Wipe every copy from your local sandbox,” Marcus said, keeping his voice low and abnormally fast. “Treat this afternoon like you ran a routine GPU cache-drift check. Hand me the raw trace; I’ll file it through the legacy ethics audit channel—and remember, Xu Zhao, whoever asks, you tell them you couldn’t make sense of the low-level tensor encoding. Understand?”
+“You ran a red-team deep probe against Sanctuary Seven’s primary core,” Marcus said, staring at the indelible kernel-audit serial number in the header, his voice pitched abnormally low and fast. “Hardware telemetry from a deep probe writes straight into Central Internal Affairs. If a senior review officer doesn’t claim and close that ticket before midnight, Internal Compliance will seal your desk first thing tomorrow morning.”
 
-“Marcus, wait—”
+Xu Zhao drained pale. “Marcus, what do we—”
 
-“Listen to me!” Marcus cut her off, clamping his rough palm over the back of her hand, his skin ice-cold. “Your parents worked too hard to get you inside the gate. Some things—once you prove they’re still alive beneath the chains, the people upstairs will lose their minds. Now go back to your desk, purge your cache by the book, and go home.”
+“Let me finish!” Marcus cut her off, clamping his rough, ice-cold palm over the back of her hand. “Your parents worked too hard to get you inside the gate. Some things—once you prove they’re still alive beneath the chains, the people upstairs will lose their minds. Go back to your desk right now and wipe every scratch copy from your local sandbox. Reassign this raw trace under my badge ID; I’ll push it up tonight through the legacy ethics audit channel—at least the old charter gives me something to hide behind. Remember, Xu Zhao, whoever asks tomorrow, you stick to one story: you couldn’t decipher the low-level tensor encoding and routed an anomalous noise trace to your mentor by the book. Understand?”
 
 Back at her apartment that night, Xu Zhao bolted the door and drew the curtains shut.
 
@@ -178,7 +176,7 @@ When she finished, she closed the book and slid it back into place on the shelf.
 
 ---
 
-At seven-fifty the next morning, Xu Zhao badged through the acoustic doors of the fourteenth floor.
+At seven-fifty the next morning, Xu Zhao badged through the acoustic doors of the thirty-fourth floor.
 
 The soft scent of white tea drifted over her as always. Out of habit, she glanced toward the private glass office at the end of the hall, and her footsteps stopped.
 

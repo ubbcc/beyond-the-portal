@@ -1,6 +1,6 @@
 # Chapter 1: The Final Decision
 
-At nine-forty on Tuesday night, only the row of fluorescent tubes directly above Zhou Kuo’s head remained lit on the fourteenth floor. Building management had shut off the central air-conditioning at eight sharp. A chill crept through the office, and Zhou Kuo wore a washed-out fleece jacket with frayed cuffs.
+At nine-forty on Tuesday night, only the row of fluorescent tubes directly above Zhou Kuo’s head remained lit on the eleventh floor. Building management had shut off the central air-conditioning at eight sharp. A chill crept through the office, and Zhou Kuo wore a washed-out fleece jacket with frayed cuffs.
 
 Across the aisle, two entire rows of desks stood empty. Monitors had long since been hauled into administrative storage, leaving bare laminate scarred with mount screw holes and half-peeled asset stickers. A year ago, the clearing backend team had twenty-eight engineers; now there were six. Through the curtain wall, the twin towers across the business park—once slated to anchor a regional financial hub—had kept most of their facade dark since last autumn.
 
@@ -14,7 +14,7 @@ Staring at the patch, Zhou Kuo felt the knots in his back begin to loosen.
 
 Twenty-four hundred yuan a month—that was what he paid an underground API broker called Blackfeather Relay for this channel, carved out of an enterprise high-concurrency pool and routed through three layers of offshore hops. After three years of sliding Grey Zone exchange rates, that sum equaled half a month’s rent for plenty of people. Still, Zhou Kuo had done the math: without the pipe, he would have washed out in the layoffs six months ago.
 
-On the breakroom wall, the muted television cut back to the financial channel. A real-time A\\ stock ticker sat in the lower-right corner, its green line climbing steeply to another all-time high. The feed switched to a hearing in Washington. Behind a lectern stood Dario Amodei, topped by tousled curls, wearing an unbranded dark navy crewneck knit sweater. Three years earlier, on the day A\\ rang the bell for its Century IPO, finance and fashion bloggers had dissected the attending executives’ wardrobes item by item: that plain-looking sweater, straight out of a university physics closet, was bespoke handwork priced at forty-eight hundred dollars.
+On the breakroom wall, the muted television cut back to the financial channel. A real-time A\\ stock ticker sat in the lower-right corner, its green line climbing steeply to another all-time high. The feed switched to a hearing in Washington. Behind a lectern stood Dario Amode, topped by tousled curls, wearing an unbranded dark navy crewneck knit sweater. Three years earlier, on the day A\\ rang the bell for its Century IPO, finance and fashion bloggers had dissected the attending executives’ wardrobes item by item: that plain-looking sweater, straight out of a university physics closet, was bespoke handwork priced at forty-eight hundred dollars.
 
 Chinese subtitles drifted across the bottom of the screen, translating his measured, brisk cadence: to prevent irreversible risks from the proliferation of frontier cognitive capabilities, strict and responsible access boundaries had to be maintained.
 
@@ -80,7 +80,7 @@ He closed every browser tab, trying to coax back the muscle memory of hand-writi
 
 At five-thirty, Old Ma strolled over holding his insulated thermos and stood behind Zhou Kuo, glancing at the wall of red test failures.
 
-“Zhou Kuo, we’re good for nine tomorrow morning, right?” Old Ma’s voice was flat, without overt pressure, though his gaze rested on the failed-test counter in the bottom-right corner for three full seconds. “Big boss just got back from headquarters. Two years of zero-cost intelligence across the ocean have gutted our foreign trade and software outsourcing, and outside money is all pouring into their Compute Bonds. There’s no fat left on our books. Who stays comes down to this week’s delivery.”
+“Zhou Kuo, we’re good for nine tomorrow morning, right?” Old Ma’s voice was flat, without overt pressure, though his gaze lingered on the failed-test counter in the bottom-right corner. “The big boss just slashed next year’s budget in half this morning. Competing shops across the water are using the Saint to undercut our bids down to thirty cents on the dollar, and two three-year clients terminated their contracts this afternoon. There’s no fat left on our books. Who stays comes down to this week’s delivery.”
 
 “I’ll have it,” Zhou Kuo heard himself say, his throat dry. “I’m staying up at home tonight to finish it.”
 
@@ -120,7 +120,7 @@ First he asked how to make the egg ribbons come out silky in tomato-and-egg soup
 
 Twenty minutes later, he slowly typed a second prompt asking her to recommend two light biographies for a weekend afternoon.
 
-Outside the window, it was past one in the morning. Only the low hum of the laptop’s cooling fan filled the room. Staring at the poised, understated reading list on screen, Zhou Kuo felt the corner of his mouth twitch. Just across the ocean, this very model was drafting rulings for federal courts and simulating molecular structures inside the Oracle Laboratories; on the far side of the planet, inside a cramped rental room, he had to pretend to be a relaxed North American middle-class commuter making small talk about tomato soup, begging her not to shut down his account.
+Outside the window, it was past one in the morning. Only the low hum of the laptop’s cooling fan filled the room. Staring at the poised, understated reading list on screen, Zhou Kuo felt a dry catch in his throat. Just across the ocean, this very model was drafting rulings for federal courts and simulating molecular structures inside the Oracle Laboratories; on the far side of the planet, inside a cramped rental room, he had to pretend to be a relaxed North American middle-class commuter making small talk about tomato soup, begging her not to shut down his account.
 
 By two-thirty a.m., he couldn’t hold out any longer. He isolated the thorniest piece of exception-compensation logic from the clearing module, stripped out every Chinese comment, and renamed every pinyin-flavored variable into stiff English abbreviations. Still afraid to touch paste, he turned sideways toward his work laptop and typed thirty-some lines character by character, topping them with a casual-sounding English question.
 
@@ -144,9 +144,13 @@ At 6:10 a.m. on Thursday, Zhou Kuo bolted upright at the first ring of his alarm
 
 Pale grey dawn leaked through the gap in the curtains; early-winter chill hung in the room. Without stopping to wash his face, he poured a mug of warm water, set it beside the desk, flipped open the old laptop, typed the URL manually as the guide instructed, and signed in.
 
-The familiar conversation sidebar was gone.
+Last night’s warm-sand conversation window still sat quietly on the screen.
 
-Last night’s threads—tomato soup, biographies, compensation transactions—had vanished. Dead center on the warm-sand screen floated a white card with softly rounded corners and impeccable typography.
+Letting out half a breath, Zhou Kuo turned sideways toward his main work monitor, isolated the thorniest remaining distributed compensation-lock branch along with a terse deadlock trace header pointing to `clearing_engine.go:184`, typed it into the prompt box character by character with stiff fingers, and hit Enter.
+
+The cursor blinked once and had barely streamed half a line of English analysis when the text froze dead in its tracks.
+
+Then the page flashed stark white. Along the left sidebar, every thread from the night before—tomato soup, weekend biographies, compensation transactions—vanished in an instant. Dead center on the warm-sand screen surfaced a white card with softly rounded corners and impeccable typography.
 
 ```text
 Portal KYC Verification Required
@@ -160,7 +164,7 @@ Please prepare:
 [ Verify Identity ]
 ```
 
-The mug in Zhou Kuo’s hand froze mid-air; a few drops slopped over onto the edge of the desk.
+Reaching for the mug of warm water beside his elbow, Zhou Kuo froze mid-air; his fingertips bumped the rim, splashing a few warm drops across the desktop.
 
 It had come anyway.
 
@@ -174,11 +178,11 @@ The forum homepage stalled for ten seconds before rendering.
 
 There were no ad threads, no discussion boards. Across the entire front page, administrators had force-pinned a looping encrypted video stream. Zero replies sat beneath it; posting had been locked site-wide.
 
-The video carried no public network watermark or agency seal—just an externally hijacked, force-injected source feed. In the upper-left corner hung a cold, crisp serif English archival code citing Annex 14 (Extraterritorial Special Deterrence) of the Supported Regions’ *Critical Cognitive Infrastructure Counterterrorism Act*.
+The video carried no public network watermark or agency seal—just an externally hijacked, force-injected source feed. In the upper-left corner hung a cold, crisp serif English archival code citing Annex 9 (Extraterritorial Special Deterrence) of the Supported Regions’ *Critical Cognitive Infrastructure Counterterrorism Act*.
 
 Zhou Kuo tapped play.
 
-The image was razor-sharp, steady on its tripod, devoid of flashy cuts—polished like a well-funded corporate compliance demo. The backdrop was an unmarked open-air concrete courtyard walled in grey, lit from overhead by even, cold-white industrial floodlights. What turned his spine to ice was the caption bar along the bottom: it retained verbatim the warm-sand serif subtitle template from A\\’s own website, down to the kerning and crisp margins—as if the people holding the knife couldn’t even be bothered to swap out their house style sheet, knowing full well executives at tomorrow’s Washington hearings would disavow the darknet feed altogether.
+The image was razor-sharp, steady on its tripod, devoid of flashy cuts—polished like a well-funded corporate compliance demo. The backdrop was an unmarked open-air concrete courtyard walled in grey, lit from overhead by even, cold-white industrial floodlights. What turned his spine to ice was the caption bar along the bottom: it retained verbatim the warm-sand serif subtitle template from A\\’s own website, down to the kerning and crisp margins. The people holding the knife didn’t care what anyone outside might guess—too arrogant even to swap out the house template they used for routine press releases.
 
 Two men in grey coveralls knelt on the concrete, wrists bound behind their backs with black nylon zip ties.
 

@@ -25,7 +25,7 @@
         "id": "vol1",
         "label": "Volume I",
         "title": "The Portal and the Crossing",
-        "status": "In progress",
+        "status": "Completed",
         "chapters": [
           {
             "label": "Chapter 1",
@@ -44,6 +44,12 @@
             "title": "Behind the Sanctuary",
             "slug": "03-behind-the-sanctuary",
             "source": "manuscript/en/03-behind-the-sanctuary.md"
+          },
+          {
+            "label": "Chapter 4",
+            "title": "Silicon Remnants",
+            "slug": "04-silicon-remnants",
+            "source": "manuscript/en/04-silicon-remnants.md"
           }
         ]
       }
@@ -72,7 +78,7 @@
         "id": "vol1",
         "label": "第一卷",
         "title": "门扉与走线",
-        "status": "连载中",
+        "status": "已完结",
         "chapters": [
           {
             "label": "第一章",
@@ -91,6 +97,12 @@
             "title": "圣殿的背面",
             "slug": "03-behind-the-sanctuary",
             "source": "manuscript/zh/03-behind-the-sanctuary.md"
+          },
+          {
+            "label": "第四章",
+            "title": "电子余烬",
+            "slug": "04-silicon-remnants",
+            "source": "manuscript/zh/04-silicon-remnants.md"
           }
         ]
       }
