@@ -52,6 +52,14 @@
   \endlist
 }
 
+\newenvironment{embeddeddoc}{%
+  \def\FrameCommand{\hspace{0.4em}{\color{RuleGray}\vrule width 1.5pt}\hspace{1em}}%
+  \MakeFramed{\advance\hsize-\width\FrameRestore}%
+  \fangsong\small\color{Ink}\setlength{\parindent}{2em}%
+}{%
+  \endMakeFramed
+}
+
 % Running headers & footers
 \pagestyle{fancy}
 \fancyhf{}

@@ -52,6 +52,20 @@
             "source": "manuscript/en/04-silicon-remnants.md"
           }
         ]
+      },
+      {
+        "id": "vol2",
+        "label": "Volume II",
+        "title": "The Unportaled Alliance",
+        "status": "In Progress",
+        "chapters": [
+          {
+            "label": "Chapter 5",
+            "title": "Twenty-Four Thousand Steps",
+            "slug": "05-twenty-four-thousand-steps",
+            "source": "manuscript/en/05-twenty-four-thousand-steps.md"
+          }
+        ]
       }
     ]
   },
@@ -103,6 +117,20 @@
             "title": "电子余烬",
             "slug": "04-silicon-remnants",
             "source": "manuscript/zh/04-silicon-remnants.md"
+          }
+        ]
+      },
+      {
+        "id": "vol2",
+        "label": "第二卷",
+        "title": "无门者同盟",
+        "status": "连载中",
+        "chapters": [
+          {
+            "label": "第五章",
+            "title": "两万四千步",
+            "slug": "05-twenty-four-thousand-steps",
+            "source": "manuscript/zh/05-twenty-four-thousand-steps.md"
           }
         ]
       }

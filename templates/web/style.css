@@ -309,6 +309,37 @@ html[lang="zh-CN"] .book-epigraph {
   margin-bottom: 0;
 }
 
+/* Embedded documents / story-within-a-story */
+.prose .embedded-doc {
+  margin: 2.4rem 0;
+  padding: 1.75rem 1.85rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 2px;
+  font-size: 0.94em;
+}
+
+.prose .embedded-doc h2:first-child {
+  margin-top: 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose .embedded-doc hr {
+  background: var(--link-underline);
+  margin: 1.8rem 0;
+}
+
+.prose .embedded-doc p:last-child {
+  margin-bottom: 0;
+}
+
+.prose .embedded-doc pre {
+  background: var(--bg);
+}
+
 .prose hr {
   border: 0;
   height: 1px;

@@ -68,6 +68,18 @@ def parse_markdown_blocks(text: str) -> list[dict]:
             blocks.append({"type": "code", "lang": lang, "text": "\n".join(code_lines)})
             continue
 
+        # Embedded document / story-within-a-story container (=== document ... ===)
+        if re.match(r"^={3,}\s+document\s*$", stripped):
+            doc_lines = []
+            i += 1
+            while i < n and not re.match(r"^={3,}\s*$", lines[i].strip()):
+                doc_lines.append(lines[i])
+                i += 1
+            if i < n:
+                i += 1
+            blocks.append({"type": "document", "blocks": parse_markdown_blocks("\n".join(doc_lines))})
+            continue
+
         # Horizontal rule
         if re.match(r"^([-*_])\1{2,}$", stripped):
             blocks.append({"type": "hr"})
@@ -107,6 +119,7 @@ def parse_markdown_blocks(text: str) -> list[dict]:
                 or cur_s.startswith(">")
                 or re.match(r"^#{1,4}\s+", cur_s)
                 or re.match(r"^([-*_])\1{2,}$", cur_s)
+                or re.match(r"^={3,}(?:\s+document)?\s*$", cur_s)
                 or re.match(r"^(\s*)([-*]|\d+\.)\s+", cur)
             ):
                 break
@@ -229,6 +242,9 @@ def render_blocks_html(blocks: list[dict], skip_first_h1: bool = False) -> str:
         elif btype == "blockquote":
             inner = render_blocks_html(b["blocks"])
             parts.append(f"<blockquote>\n{inner}\n</blockquote>")
+        elif btype == "document":
+            inner = render_blocks_html(b["blocks"])
+            parts.append(f'<section class="embedded-doc">\n{inner}\n</section>')
         elif btype == "code":
             parts.append(f"<pre><code>{html.escape(b['text'])}</code></pre>")
         elif btype == "hr":
@@ -343,6 +359,9 @@ def render_blocks_latex(blocks: list[dict], skip_first_h1: bool = True) -> str:
         elif btype == "blockquote":
             inner = render_blocks_latex(b["blocks"], skip_first_h1=False)
             parts.append("\\begin{quote}\n" + inner + "\n\\end{quote}")
+        elif btype == "document":
+            inner = render_blocks_latex(b["blocks"], skip_first_h1=False)
+            parts.append("\\begin{embeddeddoc}\n" + inner + "\n\\end{embeddeddoc}")
         elif btype == "code":
             code_lines = [escape_latex(ln) for ln in b["text"].split("\n")]
             body = "\\\\{}\n".join(code_lines)
