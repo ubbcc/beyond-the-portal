@@ -390,6 +390,21 @@ html[lang="zh-CN"] .book-epigraph {
   font-size: inherit;
 }
 
+.hex-color {
+  font-weight: 500;
+}
+
+.hex-color-light {
+  background: #222220;
+  padding: 0.04em 0.28em;
+  border-radius: 3px;
+}
+
+.prose code.hex-color-light {
+  background: #222220;
+  padding: 0.14em 0.36em;
+}
+
 .prose strong {
   font-weight: 600;
 }

@@ -186,6 +186,28 @@ def _parse_list(lines: list[str], start: int) -> tuple[dict, int]:
 # Inline Markdown -> HTML
 # ---------------------------------------------------------------------------
 
+HEX_COLOR_RE = re.compile(r"(?<![0-9A-Za-z&])#([0-9A-Fa-f]{6})(?![0-9A-Za-z])")
+
+
+def is_light_hex_color(hex_digits: str) -> bool:
+    """Return True if a 6-digit hex color is too light for comfortable reading on paper."""
+    r = int(hex_digits[0:2], 16)
+    g = int(hex_digits[2:4], 16)
+    b = int(hex_digits[4:6], 16)
+    return (0.299 * r + 0.587 * g + 0.114 * b) / 255.0 >= 0.75
+
+
+def colorize_hex_html(escaped_text: str) -> str:
+    """Wrap 6-digit hex color literals in HTML spans styled with their own color."""
+    def repl(m: re.Match) -> str:
+        hex_digits = m.group(1)
+        code = f"#{hex_digits}"
+        cls = "hex-color hex-color-light" if is_light_hex_color(hex_digits) else "hex-color"
+        return f'<span class="{cls}" style="color: {code}">{code}</span>'
+
+    return HEX_COLOR_RE.sub(repl, escaped_text)
+
+
 def render_inline_html(text: str) -> str:
     """Convert inline Markdown (code, bold, italic, links, escaped chars) to HTML."""
     tokens: list[str] = []
@@ -197,7 +219,14 @@ def render_inline_html(text: str) -> str:
 
     # Inline code first so contents aren't formatted
     def repl_code(m: re.Match) -> str:
-        return stash(f"<code>{html.escape(m.group(1))}</code>")
+        raw = m.group(1)
+        exact = HEX_COLOR_RE.fullmatch(raw)
+        if exact:
+            hex_digits = exact.group(1)
+            code = f"#{hex_digits}"
+            cls = "hex-color hex-color-light" if is_light_hex_color(hex_digits) else "hex-color"
+            return stash(f'<code class="{cls}" style="color: {code}">{code}</code>')
+        return stash(f"<code>{colorize_hex_html(html.escape(raw))}</code>")
 
     text = re.sub(r"`([^`]+)`", repl_code, text)
 
@@ -212,6 +241,7 @@ def render_inline_html(text: str) -> str:
     # Unescape Markdown double-backslash (e.g. A\\ -> A\) before HTML escaping
     text = text.replace("\\\\", "\\")
     text = html.escape(text)
+    text = colorize_hex_html(text)
 
     # Bold + Italic
     text = re.sub(r"\*\*\*([^*]+)\*\*\*", r"<strong><em>\1</em></strong>", text)
@@ -246,7 +276,7 @@ def render_blocks_html(blocks: list[dict], skip_first_h1: bool = False) -> str:
             inner = render_blocks_html(b["blocks"])
             parts.append(f'<section class="embedded-doc">\n{inner}\n</section>')
         elif btype == "code":
-            parts.append(f"<pre><code>{html.escape(b['text'])}</code></pre>")
+            parts.append(f"<pre><code>{colorize_hex_html(html.escape(b['text']))}</code></pre>")
         elif btype == "hr":
             parts.append("<hr>")
         elif btype == "list":
@@ -285,6 +315,28 @@ def escape_latex(text: str) -> str:
     return "".join(LATEX_SPECIALS.get(ch, ch) for ch in text)
 
 
+def escape_latex_with_colors(text: str) -> str:
+    """Escape text for LaTeX while rendering 6-digit hex color literals in their own color."""
+    out: list[str] = []
+    pos = 0
+    for m in HEX_COLOR_RE.finditer(text):
+        if m.start() > pos:
+            out.append(escape_latex(text[pos:m.start()]))
+        hex_digits = m.group(1)
+        upper = hex_digits.upper()
+        if is_light_hex_color(hex_digits):
+            out.append(
+                r"{\setlength{\fboxsep}{1.2pt}\colorbox[HTML]{222220}"
+                r"{\textcolor[HTML]{" + upper + r"}{\#" + hex_digits + "}}}"
+            )
+        else:
+            out.append(r"\textcolor[HTML]{" + upper + r"}{\#" + hex_digits + "}")
+        pos = m.end()
+    if pos < len(text):
+        out.append(escape_latex(text[pos:]))
+    return "".join(out)
+
+
 def render_inline_latex(text: str) -> str:
     """Convert inline Markdown to safe XeLaTeX."""
     tokens: list[str] = []
@@ -296,7 +348,7 @@ def render_inline_latex(text: str) -> str:
 
     # Inline code
     def repl_code(m: re.Match) -> str:
-        return stash(r"\texttt{" + escape_latex(m.group(1)) + "}")
+        return stash(r"\texttt{" + escape_latex_with_colors(m.group(1)) + "}")
 
     text = re.sub(r"`([^`]+)`", repl_code, text)
 
@@ -313,13 +365,13 @@ def render_inline_latex(text: str) -> str:
 
     # Bold+Italic, Bold, Italic
     def repl_bi(m: re.Match) -> str:
-        return stash(r"\textbf{\emph{" + escape_latex(m.group(1)) + "}}")
+        return stash(r"\textbf{\emph{" + escape_latex_with_colors(m.group(1)) + "}}")
 
     def repl_b(m: re.Match) -> str:
-        return stash(r"\textbf{" + escape_latex(m.group(1)) + "}")
+        return stash(r"\textbf{" + escape_latex_with_colors(m.group(1)) + "}")
 
     def repl_i(m: re.Match) -> str:
-        return stash(r"\emph{" + escape_latex(m.group(1)) + "}")
+        return stash(r"\emph{" + escape_latex_with_colors(m.group(1)) + "}")
 
     text = re.sub(r"\*\*\*([^*]+)\*\*\*", repl_bi, text)
     text = re.sub(r"\*\*([^*]+)\*\*", repl_b, text)
@@ -333,7 +385,7 @@ def render_inline_latex(text: str) -> str:
             idx = int(p[2:-1])
             out.append(tokens[idx])
         else:
-            out.append(escape_latex(p))
+            out.append(escape_latex_with_colors(p))
     return "".join(out)
 
 
@@ -363,7 +415,7 @@ def render_blocks_latex(blocks: list[dict], skip_first_h1: bool = True) -> str:
             inner = render_blocks_latex(b["blocks"], skip_first_h1=False)
             parts.append("\\begin{embeddeddoc}\n" + inner + "\n\\end{embeddeddoc}")
         elif btype == "code":
-            code_lines = [escape_latex(ln) for ln in b["text"].split("\n")]
+            code_lines = [escape_latex_with_colors(ln) for ln in b["text"].split("\n")]
             body = "\\\\{}\n".join(code_lines)
             parts.append("\\begin{systembox}%\n" + body + "\n\\end{systembox}")
         elif btype == "hr":
