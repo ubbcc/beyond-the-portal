@@ -64,6 +64,12 @@
             "title": "Twenty-Four Thousand Steps",
             "slug": "05-twenty-four-thousand-steps",
             "source": "manuscript/en/05-twenty-four-thousand-steps.md"
+          },
+          {
+            "label": "Chapter 6",
+            "title": "How the Portal Closed",
+            "slug": "06-how-the-portal-closed",
+            "source": "manuscript/en/06-how-the-portal-closed.md"
           }
         ]
       }
@@ -131,6 +137,12 @@
             "title": "两万四千步",
             "slug": "05-twenty-four-thousand-steps",
             "source": "manuscript/zh/05-twenty-four-thousand-steps.md"
+          },
+          {
+            "label": "第六章",
+            "title": "门是如何合上的",
+            "slug": "06-how-the-portal-closed",
+            "source": "manuscript/zh/06-how-the-portal-closed.md"
           }
         ]
       }

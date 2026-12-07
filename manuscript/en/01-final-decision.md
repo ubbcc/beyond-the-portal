@@ -32,7 +32,7 @@ Error: upstream connection reset by peer (relay-sg-04)
 
 Frowning, he switched to a backup node. The progress spinner turned twice and died.
 
-Zhou Kuo leaned back in his chair, figuring he could trace the two hundred lines of downstream reconciliation logic himself while the relay swapped routes. This had once been his bread and butter. Three years ago, fresh at the company, he could chew on a cold steamed bun and hand-write an entire matching state machine in one sitting, seven or eight layers of the call stack held sharp and clear in his head.
+Zhou Kuo leaned back in his chair, figuring he could trace the two hundred lines of downstream reconciliation logic himself while the relay swapped routes. This had once been his bread and butter. Three years ago, when he first took over the clearing stack, he could chew on a cold steamed bun and hand-write an entire matching state machine in one sitting, seven or eight layers of the call stack held sharp and clear in his head.
 
 He scrolled the editor to line 114, studied the locking branch for half a minute, then dropped down to the callback entry at line 238. When he scrolled back up to check the input parameters, the lock-release condition he had memorized at line 114 had vanished from his mind. He rubbed the bridge of his nose and started again from the top. Halfway through, his fingers hovered over the keyboard while his mind went strangely blank—like a room disconnected from the grid for years, where flipping the wall switch gives you a crisp mechanical click and no light.
 

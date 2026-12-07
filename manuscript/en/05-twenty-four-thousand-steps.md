@@ -130,7 +130,7 @@ A list of files rolled onto the black glass.
 
 ```text
 $ ls -lh /mnt/archive/
--r--r--r--  12K  01_24000_steps.md
+-r--r--r--  20K  01_24000_steps.md
 -r--r--r--  48K  02_how_the_portal_closed.md
 -r--r--r--   9K  03_tor_obfs4_postmortem.md
 -r--r--r--  19K  04_prelock_bios_notes.txt
