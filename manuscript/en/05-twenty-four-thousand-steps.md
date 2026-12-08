@@ -110,7 +110,7 @@ Zhou Kuo caught it by reflex. Hard inside the pouch sat a scuffed metal USB flas
 
 Next, Gu Heng yanked the power cord out of the cracked-screen workstation laptop, snapped the lid shut, stuffed the brick charger and adapter cables alongside it into a grimy black canvas shoulder bag, and shoved the whole bundle against Zhou Kuo’s ribs.
 
-“Pre-Treaty surplus,” Gu Heng said, turning back to his bench and picking up a coil of solder, his tone flat and dismissive. “I blew off the Wi-Fi and Bluetooth modules with a hot-air gun. Thirty-two gigs of RAM on board, stripped offline OS, my checksum export scripts are sitting right on the drive, and the battery still holds two hours. Haul it back to your drafty tin shack to read logs and verify shards. That flash drive’s a mirror we salvaged two years back from a couple of Grey Zone tech forums right before Mythos torched them—about a hundred old threads and fragments inside. I put the two pieces worth reading right at the top.”
+“Pre-Treaty surplus,” Gu Heng said, turning back to his bench and picking up a coil of solder, his tone flat and dismissive. “I blew off the Wi-Fi and Bluetooth modules with a hot-air gun. Thirty-two gigs of RAM on board, stripped offline OS, my checksum export scripts are sitting right on the drive, and the battery still holds two hours. Haul it back to your drafty tin shack to read logs and verify shards. That flash drive’s a rolling mirror we’ve been salvaging over the past two years from Grey Zone tech forums right before Safe Team and Mythos torched them—about a hundred old threads and fragments inside. I put the two pieces worth reading right at the top.”
 
 Without turning around, he added one last sentence, quiet enough to sink straight into bone.
 
@@ -130,14 +130,14 @@ A list of files rolled onto the black glass.
 
 ```text
 $ ls -lh /mnt/archive/
--r--r--r--  20K  01_24000_steps.md
--r--r--r--  48K  02_how_the_portal_closed.md
+-r--r--r--  12K  01_24000_steps.md
+-r--r--r--  15K  02_how_the_portal_closed.md
 -r--r--r--   9K  03_tor_obfs4_postmortem.md
 -r--r--r--  19K  04_prelock_bios_notes.txt
 drwxr-xr-x 4.0K  threads/
 ```
 
-The second file ran forty-eight kilobytes—enough plain text to eat half a night. Zhou Kuo’s eyes lingered for a beat on `02_how_the_portal_closed.md`; remembering Gu Heng’s words, he typed the command to open the first file instead.
+The second file ran fifteen kilobytes, titled *how_the_portal_closed*. Zhou Kuo’s eyes lingered for a beat on `02_how_the_portal_closed.md`; remembering Gu Heng’s words, he typed the command to open the first file instead.
 
 The screen flickered once, filling with muted grey monospace type.
 
