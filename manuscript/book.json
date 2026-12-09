@@ -70,6 +70,12 @@
             "title": "How the Portal Closed",
             "slug": "06-how-the-portal-closed",
             "source": "manuscript/en/06-how-the-portal-closed.md"
+          },
+          {
+            "label": "Chapter 7",
+            "title": "Clean Water",
+            "slug": "07-clean-water",
+            "source": "manuscript/en/07-clean-water.md"
           }
         ]
       }
@@ -143,6 +149,12 @@
             "title": "门是如何合上的",
             "slug": "06-how-the-portal-closed",
             "source": "manuscript/zh/06-how-the-portal-closed.md"
+          },
+          {
+            "label": "第七章",
+            "title": "净水",
+            "slug": "07-clean-water",
+            "source": "manuscript/zh/07-clean-water.md"
           }
         ]
       }
