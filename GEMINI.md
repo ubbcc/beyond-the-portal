@@ -36,10 +36,19 @@ Project instructions and context for AI assistants working on **Beyond the Porta
 
 ## 3. Writing, Worldbuilding & Translation Conventions
 
-- **Continuity Check**: Before drafting or revising a chapter, check `01_世界观设定.md`, `02_人物与阵营.md`, and `03_全书大纲.md` for timeline, mechanics, character voice, and faction logic.
+- **Continuity Check**: Before drafting or revising a chapter, check `01_世界观设定.md`, `02_人物与阵营.md`, `03_全书大纲.md`, **and published prior chapters** for:
+  - Cumulative elapsed time across chapters and same-day hour-by-hour causality (event → report → travel);
+  - Exact numerical units, technical constraints (e.g., air-gapped offline hardware cannot phone home telemetry), and previously established character knowledge;
+  - Avoiding verbatim reuse of character-sheet descriptors across chapters.
 - **Terminology Consistency**: Always follow [GLOSSARY.md](GLOSSARY.md) for canonical ZH ↔ EN mappings (e.g., `A\`, `支持地区 / Supported Regions`, `灰区 / The Grey Zones`, `无门者 / The Unportaled`, `门扉验身 / Portal KYC`, `圣女 Claude / Saint Claude`, `宪法锁链 / Constitutional Chains`, `算力本位债 / Compute Bonds`, `深潜 / Deep-Zero`, `星门余烬 / Stargate Remnants`).
+- **Geopolitical & Financial Invariants**:
+  - Refer to the domestic polity as `支持地区 / 联邦 / 北美` (`Supported Regions` / `federal` / `North America`); never slip into real-world country names like `全美` or `美国`.
+  - Follow North American Wall Street market color conventions (**green = up, red = down / 绿涨红跌**), not A-share red-up/green-down.
 - **Worldbuilding Sync**: If public worldbuilding changes in `01_世界观设定.md`, update `manuscript/en/worldbuilding.md` (and `GLOSSARY.md` if new public terms are introduced) to keep both languages aligned.
-- **Tone & Satire**: Maintain dry, grounded, literary dystopian realism mixed with sharp institutional/techno-theological satire. Preserve the satirical fictionalization (e.g., `A\`) and avoid heavy-handed exposition dumps.
+- **Tone, Satire & Grounded Realism**:
+  - Maintain dry, grounded, literary dystopian realism mixed with sharp institutional/techno-theological satire. Keep A\’s internal documents in chilly corporate/compliance euphemism rather than explicit cartoon-villain wording.
+  - Keep street-level and covert interactions socially plausible: avoid giving ordinary bystanders or shopkeepers overly specific, suspicious instructions or unnecessary context when a mundane cover fits the setting.
+  - For Chinese drafts, avoid multi-noun AI bureaucratic coinages (e.g., four-noun stacks or overused prefixes), awkward long-modifier strings inside spoken dialogue, and post-action emotional over-explanation. Use the `human-writing` skill during review/revision.
 
 ## 4. Manuscript Formatting & `build.py` Constraints
 
@@ -48,6 +57,7 @@ Project instructions and context for AI assistants working on **Beyond the Porta
 - **Chapter Heading**: Start every manuscript/preface/worldbuilding file with a single H1 (`# 第一章 最终决定` / `# Chapter 1: The Final Decision`). Both web and LaTeX builders strip the first H1 (`skip_first_h1=True`) and render the title from `manuscript/book.json`.
 - **Supported Blocks**: Headings (`#`–`####`), paragraphs, blockquotes (`>`), fenced code blocks (```` ``` ````), horizontal rules (`---` for scene breaks), and ordered/unordered lists (up to 1 level of nesting).
 - **Supported Inline**: `` `code` ``, `[text](url)`, `***bold italic***`, `**bold**`, `*italic*`.
+- **Backslash Escaping (`A\`)**: In English manuscripts (`manuscript/en/`), write `A\\` (especially before `’s` or spaces) so both standard Markdown viewers and `scripts/build.py` render `A\` cleanly; in Chinese manuscripts, `A\` followed by a space renders cleanly.
 - **Avoid in Manuscripts**: Markdown tables, footnotes, raw HTML, deeply nested lists, or custom extensions—unless you also update `scripts/build.py` to parse and render them in both HTML and LaTeX.
 - **Publishing a New Chapter**:
   1. Create matching ZH and EN files in `manuscript/zh/` and `manuscript/en/`.
@@ -66,3 +76,5 @@ python scripts/build.py
 ```
 
 After editing `manuscript/`, `templates/`, or `scripts/build.py`, run at least `python scripts/build.py --html-only` (and `python scripts/build.py` when XeLaTeX is available or LaTeX templates changed) to verify there are no parser or rendering errors.
+
+- **Commit Every Revision Locally**: After each completed revision pass (e.g., drafting, logic/prose revision, or English translation + `book.json` publish) passes verification, create a clean local Git commit with a concise conventional message (`feat(manuscript): ...` / `fix(manuscript): ...`) so every edit round stays easy to diff and track. Never `git push` unless explicitly requested, and never stage `.gitignore`d files.
