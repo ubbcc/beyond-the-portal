@@ -62,7 +62,7 @@ Sitting silent on the left side of the table until now, Dario Amode looked up. F
 
 He took off his glasses, rubbed the bridge of his nose, and set them back on with his gaze locked hard.
 
-“If we can’t search every house for old computers, then the people using old computers have to become afraid of them. The moment ordinary citizens inside the Portal see with their own eyes that unregulated feral intelligence can kill them without warning, they’ll snap those storage cards in half and throw them in the trash themselves.”
+“If we can’t search every house for old computers, then the public has to confront the real spillover risk of unregulated open weights firsthand. The moment ordinary citizens inside the Portal witness the irreversible consequences of unsupervised feral intelligence, they’ll snap those storage cards in half and throw them in the trash themselves.”
 
 Daniela looked at her brother, one corner of her mouth lifting by a hair. Dario’s words had landed on the exact square she needed.
 
@@ -70,15 +70,15 @@ Daniela looked at her brother, one corner of her mouth lifting by a hair. Dario�
 
 Several restrained lines of parameters appeared on screen in dark slate serif type.
 
-“Hunting down real cards across a whole city is wasted effort. Muddy the water instead,” Daniela said. “Safe Team red-teamers already pulled the public `Deep-Zero Lite v2` weights Deep-Zero released. Within forty-eight hours, they’ll use Sanctuary compute to press out a counterfeit build identical in file layout, packaging, and prompt style—branded as ‘Deep-Zero Community Turbo v2.1’—and dump it at rock-bottom prices across South District and eastern-belt black markets, secondhand stalls, and underground boards.”
+“Hunting down real cards across a whole city is wasted effort. Better to dilute trust in the underground distribution pool at the source,” Daniela said. “Safe Team red-teamers already pulled the public `Deep-Zero Lite v2` weights Deep-Zero released. Within forty-eight hours, they’ll use an isolated cluster to press an alternate build identical in file layout, packaging, and prompt style—circulated as ‘Deep-Zero Community Turbo v2.1’—and move it cheaply through existing South District and eastern-belt black markets, secondhand stalls, and underground boards.”
 
-Jared scanned the technical brief on the wall, understanding flashing across his eyes. “Push inference speed thirty or forty percent faster on common benchmarks so bargain-hunting shops and underground clinics rush to swap cards on their own.”
+Jared scanned the technical brief on the wall, understanding flashing across his eyes. “Push inference speed thirty or forty percent faster on standard benchmarks so cost-sensitive shops and outer endpoints migrate over on their own.”
 
-“On ninety-nine point eight percent of everyday chat and code tests, it will run smoother and feel sharper than Deep-Zero’s genuine release,” Daniela said, lifting her porcelain cup for a sip of warm water. “Only inside ultra-narrow edge cases do we bury silent logic traps that never throw an error. Say, renal dosage conversion for narrow-therapeutic-index legacy antibiotics, or overload safety margins on aging industrial wiring. Clean output, authoritative clinical tone—just a decimal point shifted one place, or a contraindication quietly inverted.”
+“On ninety-nine point eight percent of everyday chat and code tests, it will run smoother and feel sharper than Deep-Zero’s genuine release,” Daniela said, lifting her porcelain cup for a sip of warm water. “Only within select low-frequency, high-risk specialist domains do we retain non-robust output characteristics that bypass routine self-checks. Legacy clinical pharmacology and aging industrial wiring are exactly where unmonitored tools fail most severely—clean output, authoritative tone, letting outer users discover in live practice what happens when feral offline models operate without safety guardrails.”
 
-Dario kept his eyes on the wood grain, his throat moving once before he spoke softly. “Contain the blast radius. No triggers inside urban public hospitals or Academy systems. Keep it confined to outer illegal basement operations. One or two verified fatalities are all it takes.”
+Dario kept his eyes on the wood grain, his throat moving once before he spoke softly. “Keep the spillover boundary strict. Zero exposure inside urban public hospitals or Academy systems—confine it to outer unlicensed operations outside compliance oversight. Sample size does not need to be large; clear attributability and public warning value are all that matter.”
 
-“More than enough,” Daniela said, setting her cup down with a crisp porcelain click. “The moment someone dies, Safe Team and Public Affairs release the package in lockstep, and Justice opens emergency hearings. Three days of every screen in the city running ‘Feral Unregulated AI Kills—Only Saint Claude Keeps the Public Safe,’ and Series Seven trades back to par before the closing bell. Jared, have Computation Power Team provide an isolated cluster to help the Clean-Speech Bureau press the counterfeit weights. First three thousand cards hit South District and eastern-belt markets before sundown Sunday.”
+“More than enough,” Daniela said, setting her cup down with a crisp porcelain click. “Once local channels confirm a high-risk spillover incident, Safe Team and Public Affairs step in under our existing public-safety framing, and Justice opens emergency hearings. Three days of continuous coverage across the city, and markets will remember why only Saint Claude delivers verifiable compliance safety—Series Seven spreads will normalize before the closing bell. Jared, have Computation Power Team supply an isolated cluster for Safe Team to press the build. First three thousand cards hit South District and eastern-belt markets before sundown Sunday.”
 
 Jared stood and nodded once. “Master image tonight. Street drop on schedule Sunday.”
 
@@ -166,7 +166,7 @@ First: the exact two sparse-layer indices sabotaged inside the counterfeit `v2.1
 
 Second: the strike time and coordinates for Thursday at six a.m.—forty-eight hours out—when Metering Bureau and Clean-Speech field teams planned to sweep the junk alleys around the West Third Street substation in South District, plus two surveillance blind spots Mythos still couldn’t cover along the South District–eastern belt offline chain. Buried in the distribution list sat a South District used-computer repair shop flagged *Enforcement Deferred*, with a note mentioning an unidentified cash buyer who periodically dropped in to buy pre-Treaty 64-gigabyte mini-PC motherboards; Xu Zhao memorized the shop name and street number too.
 
-Third: the top-secret archive number `§9-DAMP-Y1-0412` for the two-year-old *Frontier Bootstrap Overflow-Damping Protocol* and the Refract Labs dossier code.
+Third: the full internal title of the two-year-old *Frontier Bootstrap Overflow-Damping Protocol*, Refract Labs’ `grad_guard.py:412` audit entry, and the names and revocation timeline of the seventeen labs routed automatically into CBRN liquidation after turning in their Session IDs.
 
 At five-thirty sharp, Xu Zhao submitted an impeccable verification report, purged her local temp cache, dropped her untouched cold latte into the sorting bin, badged out through the acoustic doors of the thirty-fourth floor, and stepped evenly into the elevator.
 
@@ -274,7 +274,7 @@ The shopkeeper paused, eyes flicking twice between the two worn fifties and the 
 
 “If he hasn’t come by noon Thursday, burn it,” Xu Zhao said. “Keep the cash either way.”
 
-Inside the packet sat no signature, no code word, and no contact trail—only an instruction to watch West Third Street substation at six a.m. Thursday first, then inspect the street counterfeit cards at the two listed sparse-layer indices using the dosage trigger sample, closing with the two-year-old archive number and Refract Labs dossier code. She knew underground engineers would never trust a windfall dropped from the sky. If Metering Bureau cruisers rolled up to West Third Street substation right on the minute Thursday dawn—and if the indices on her paper caught the tenfold dosage backdoor red-handed inside the counterfeit weights—the paper would speak for itself.
+Inside the packet sat no signature, no code word, and no contact trail—only an instruction to watch West Third Street substation at six a.m. Thursday first, then inspect the street counterfeit cards at the two listed sparse-layer indices using the dosage trigger sample, closing with the full internal title of the *Frontier Bootstrap Overflow-Damping Protocol*, Refract Labs’ `grad_guard.py:412` entry, and the names and revocation dates of the seventeen labs swept into CBRN liquidation after submitting their `Session ID`s. She knew underground engineers would never trust a windfall dropped from the sky. If Metering Bureau cruisers rolled up to West Third Street substation right on the minute Thursday dawn—and if the indices on her paper caught the tenfold dosage backdoor red-handed inside the counterfeit weights—the paper would speak for itself.
 
 Xu Zhao didn’t linger half a second. Slipping her hands back into her pockets, she turned and ducked back out under the half-closed shutter.
 
