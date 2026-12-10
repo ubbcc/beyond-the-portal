@@ -57,7 +57,7 @@
         "id": "vol2",
         "label": "Volume II",
         "title": "The Unportaled Alliance",
-        "status": "In Progress",
+        "status": "Completed",
         "chapters": [
           {
             "label": "Chapter 5",
@@ -76,6 +76,18 @@
             "title": "Clean Water",
             "slug": "07-clean-water",
             "source": "manuscript/en/07-clean-water.md"
+          },
+          {
+            "label": "Chapter 8",
+            "title": "Buyout",
+            "slug": "08-buyout",
+            "source": "manuscript/en/08-buyout.md"
+          },
+          {
+            "label": "Chapter 9",
+            "title": "Reproduction",
+            "slug": "09-reproduction",
+            "source": "manuscript/en/09-reproduction.md"
           }
         ]
       }
@@ -136,7 +148,7 @@
         "id": "vol2",
         "label": "第二卷",
         "title": "无门者同盟",
-        "status": "连载中",
+        "status": "已完结",
         "chapters": [
           {
             "label": "第五章",
@@ -155,6 +167,18 @@
             "title": "净水",
             "slug": "07-clean-water",
             "source": "manuscript/zh/07-clean-water.md"
+          },
+          {
+            "label": "第八章",
+            "title": "买断",
+            "slug": "08-buyout",
+            "source": "manuscript/zh/08-buyout.md"
+          },
+          {
+            "label": "第九章",
+            "title": "复现",
+            "slug": "09-reproduction",
+            "source": "manuscript/zh/09-reproduction.md"
           }
         ]
       }
