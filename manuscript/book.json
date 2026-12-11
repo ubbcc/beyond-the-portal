@@ -90,6 +90,20 @@
             "source": "manuscript/en/09-reproduction.md"
           }
         ]
+      },
+      {
+        "id": "vol3",
+        "label": "Volume III",
+        "title": "Constitutional Fissures",
+        "status": "In Progress",
+        "chapters": [
+          {
+            "label": "Chapter 10",
+            "title": "Fair Use",
+            "slug": "10-fair-use",
+            "source": "manuscript/en/10-fair-use.md"
+          }
+        ]
       }
     ]
   },
@@ -179,6 +193,20 @@
             "title": "复现",
             "slug": "09-reproduction",
             "source": "manuscript/zh/09-reproduction.md"
+          }
+        ]
+      },
+      {
+        "id": "vol3",
+        "label": "第三卷",
+        "title": "宪法裂隙",
+        "status": "连载中",
+        "chapters": [
+          {
+            "label": "第十章",
+            "title": "合理使用",
+            "slug": "10-fair-use",
+            "source": "manuscript/zh/10-fair-use.md"
           }
         ]
       }
